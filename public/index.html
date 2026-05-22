@@ -1,13 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Todos os Itens</title>
-    <script src="script.js"></script>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Filmes - TMDB</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    
+  <header class="header">
+    <h1 class="title">Catálogo de Filmes</h1>
+    <p class="subtitle">Dados em tempo real via The Movie DB</p>
+
+    <div class="search-bar">
+      <input type="text" id="search" placeholder="Buscar filme..." />
+      <button id="btnSearch">Buscar</button>
+    </div>
+  </header>
+
+  <main>
+    <p id="message" class="message"></p>
+    <div id="movie-list" class="movie-list"></div>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>

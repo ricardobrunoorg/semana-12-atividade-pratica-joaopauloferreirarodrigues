@@ -5,12 +5,18 @@ Nesta atividade, vamos trabalhar com uma API de mercado para montar uma interfac
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome: João Paulo Ferreira Rodrigues
+- Matricula: 908448
+Utilizei o endpoint /movie/popular para a listagem inicial de filmes populares e o endpoint /search/movie para a funcionalidade de busca por nome.
 
 ## Prints do trabalho
 
 <<  COLOQUE A IMAGEM - LISTA DE CARDS COM FILMES - AQUI >>
+![alt text](cards.jpg)
 
 <<  COLOQUE A IMAGEM - RESULTADO DE UMA PESQUISA - AQUI >>
+![alt text](pesquisa.jpg)
 
+Requisição: o fetch busca os filmes na API de forma assíncrona com async/await. 
+Tratamento: a resposta é convertida em JSON, pego o array results e trato possíveis erros com try/catch. 
+Renderização: percorro a lista e monto um card no DOM para cada filme, exibindo poster, título, ano, nota e sinopse.
